@@ -15,7 +15,7 @@
 <sub>Based in the Philippines · Open to software development opportunities and collaboration</sub>
 </div>
 ✦ About me
-I'm John Paul Delos Reyes (PaulDR), a Computer Science graduate and full-stack developer focused on creating reliable, intuitive software. My work spans web applications, mobile experiences, backend systems, and data-driven solutions.
+I'm Haku, a Computer Science graduate and full-stack developer focused on creating reliable, intuitive software. My work spans web applications, mobile experiences, backend systems, and data-driven solutions.
 
 I enjoy taking products from early concepts to working systems — designing interfaces, building APIs, modeling data, and making everyday workflows simpler.
 - 🚀 Currently building: Travel booking and operations experiences across the A4Travels ecosystem.
