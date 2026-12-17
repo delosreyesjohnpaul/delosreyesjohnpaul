@@ -1,391 +1,303 @@
-<!-- ──────────────────────────────────────────────────────── -->
-<!--                    HAKU · PAUL DR                        -->
-<!-- ──────────────────────────────────────────────────────── -->
+<!--
+  John Paul Delos Reyes
+  Full-Stack Developer | Software Engineering | AI & Data
+-->
 
 <div align="center">
 
-<br>
+<sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; WEB & MOBILE &nbsp; / &nbsp; AI & DATA</sub>
 
-<sub>旅するプログラマー</sub>
+<h1>John Paul Delos Reyes</h1>
 
-<h1>Haku.</h1>
+<h3>Full-Stack Developer</h3>
 
-<strong>John Paul Delos Reyes</strong>
+<p>
+I design and build web applications, mobile experiences,<br>
+and the backend systems that power them.
+</p>
 
-<br>
-<br>
+<a href="https://pauldr-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/delos-reyes-john-paul-26b028260/"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:delosreyesjohnpaul30@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-Full-Stack Developer &nbsp; · &nbsp; Software Engineering &nbsp; · &nbsp; AI & Data
-
-<br>
-
-<em>I build software for people and the work they do every day.</em>
-
-<br>
-<br>
-
-<a href="https://pauldr-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/delos-reyes-john-paul-26b028260/"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:delosreyesjohnpaul30@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
-<br>
-<br>
-
-<sub>Based in the Philippines &nbsp; · &nbsp; Available for work and collaboration</sub>
-
-<br>
-<br>
+<p>
+<sub>Philippines &nbsp; · &nbsp; Open to opportunities &nbsp; · &nbsp; Available for freelance work</sub>
+</p>
 
 </div>
 
----
+## About Me
 
-## 01 &nbsp; / &nbsp; About Me
+I'm **Paul**, a freelance full-stack developer and Computer Science graduate specializing in Data Mining.
 
-I'm **Paul**, also known as **Haku**, a Computer Science graduate specializing in Data Mining and a freelance full-stack developer based in the Philippines.
+I enjoy building products from the ground up, from planning database structures and developing APIs to designing interfaces and refining the smallest interactions.
 
-I work across web, mobile, backend development, and data. I enjoy taking a product from its first sketch to a working application, including the interfaces, APIs, databases, and infrastructure behind it.
+Currently, I work on the **A4Travels ecosystem**, developing customer-facing applications and internal business tools. Outside of client work, I build independent projects in education, cybersecurity, and automation.
 
-My background includes enterprise Java development during my internship at **Accenture Philippines**, freelance software development, and customer-facing operations.
+My background includes Java backend development during my internship at **Accenture Philippines**, along with experience in data analysis and customer-facing operations.
 
-Currently, I'm building travel technology at **A4Travels** while developing independent projects in education, cybersecurity, and automation.
+<blockquote>
+I care about how software looks, how it works, and how easily someone can use it without asking for help.
+</blockquote>
 
-I have a particular interest in Japanese-inspired design, subtle interactions, and software that feels effortless to use.
+## What I Do
 
-<br>
+### 01 &nbsp; / &nbsp; Full-Stack Development
 
-## 02 &nbsp; / &nbsp; What I Do
+I build responsive websites, SaaS applications, customer portals, booking platforms, and administrative dashboards.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+`Next.js` `React` `TypeScript` `Tailwind CSS`
 
-### ◇ &nbsp; Web Development
+### 02 &nbsp; / &nbsp; Mobile Development
 
-Responsive websites, full-stack applications, customer portals, dashboards, and interactive digital experiences.
-
-`Next.js` `React` `TypeScript`
-
-</td>
-<td width="50%" valign="top">
-
-### ◇ &nbsp; Mobile Development
-
-Cross-platform applications, mobile-first interfaces, native interactions, and offline-capable workflows.
+I develop cross-platform mobile applications with native interactions, intuitive navigation, and support for offline workflows.
 
 `React Native` `Expo` `Flutter`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 03 &nbsp; / &nbsp; Backend Engineering
 
-### ◇ &nbsp; Backend Engineering
-
-REST APIs, authentication, database architecture, payment integrations, and business logic.
+I design APIs, relational databases, authentication systems, payment integrations, and business logic for real-world applications.
 
 `Node.js` `FastAPI` `Java` `PostgreSQL`
 
-</td>
-<td width="50%" valign="top">
+### 04 &nbsp; / &nbsp; Artificial Intelligence & Data
 
-### ◇ &nbsp; AI & Data
+I explore machine learning, predictive modeling, data mining, and automation to turn raw information into useful insights.
 
-Data mining, exploratory analysis, predictive modeling, machine learning, and process automation.
+`Python` `Pandas` `Scikit-learn` `TensorFlow`
 
-`Python` `Pandas` `Scikit-learn`
+### 05 &nbsp; / &nbsp; UI & UX Engineering
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◇ &nbsp; UI & UX Design
-
-Design systems, responsive layouts, motion design, prototyping, and accessible user interfaces.
+I create responsive interfaces, reusable components, design systems, and subtle animations with an emphasis on usability and consistency.
 
 `Figma` `Tailwind CSS` `shadcn/ui`
 
-</td>
-<td width="50%" valign="top">
+## Selected Work
 
-### ◇ &nbsp; Application Security
+<sub>FEATURED PROJECT &nbsp; / &nbsp; TRAVEL TECHNOLOGY</sub>
 
-Secure authentication, input validation, URL analysis, rate limiting, and defensive application development.
+### [A4Travels ↗](https://a4travels.com/)
 
-`Python` `Docker` `FastAPI`
+**Travel Booking & Management Platform**
 
-</td>
-</tr>
-</table>
+A travel platform connecting destination discovery, online reservations, visa assistance, and payment management in one experience.
 
-<br>
+- Destination discovery and travel package management
+- Online reservations and customer booking workflows
+- Visa assistance and document submission
+- Payment processing and receipt management
+- Travel eSIM purchasing
 
-## 03 &nbsp; / &nbsp; What I Build
+`Next.js` `React` `Supabase` `PostgreSQL` `Prisma`
 
-A selection of professional work and independent projects.
+[Visit website ↗](https://a4travels.com/)
 
-<br>
+---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<sub>BUSINESS SOFTWARE &nbsp; / &nbsp; INTERNAL OPERATIONS</sub>
 
-<sub>01 &nbsp; / &nbsp; TRAVEL TECHNOLOGY</sub>
+### A4Travels Staff Workspace
 
-### A4Travels
+**Travel Operations & Administration**
 
-A travel booking platform where customers can explore destinations, reserve international trips, request visa assistance, and manage payments.
+An internal management system designed to help travel staff coordinate customer records, financial transactions, and daily operations.
 
-`Next.js` `React` `Supabase` `Prisma`
+- Reservation and customer management
+- Payment tracking and allocation
+- Embassy appointments and document checklists
+- Travel calendars and transportation coordination
+- Refund management and staff access control
 
-<br>
+`Next.js` `PostgreSQL` `Prisma` `Supabase`
 
-**[Visit website ↗](https://a4travels.com/)**
+<sub>Private business application</sub>
 
-</td>
-<td width="50%" valign="top">
+---
 
-<sub>02 &nbsp; / &nbsp; BUSINESS OPERATIONS</sub>
-
-### A4Travels Workspace
-
-An internal operations platform for managing reservations, travelers, payments, embassy appointments, documents, and travel schedules.
-
-`Next.js` `PostgreSQL` `Prisma`
-
-<br>
-
-**[View repository ↗](https://github.com/delosreyesjohnpaul/a4travels-staff-workspace)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<sub>03 &nbsp; / &nbsp; EDUCATION TECHNOLOGY</sub>
+<sub>EDUCATION TECHNOLOGY &nbsp; / &nbsp; MOBILE APPLICATION</sub>
 
 ### Acadex
 
-A school attendance and student information application for Philippine schools, with teacher dashboards, student records, QR attendance, and planned offline synchronization.
+**School Attendance & Student Information System**
+
+A mobile-first application for Philippine schools that helps teachers manage attendance and student information.
+
+- Teacher dashboards and class management
+- Student profiles and attendance history
+- QR-based and manual attendance workflows
+- Planned offline synchronization
+- Planned parent notifications and school administration
 
 `React Native` `Expo` `TypeScript`
 
-<br>
+<sub>In development</sub>
 
-<sub>● &nbsp; IN DEVELOPMENT</sub>
+---
 
-</td>
-<td width="50%" valign="top">
-
-<sub>04 &nbsp; / &nbsp; CYBERSECURITY</sub>
+<sub>CYBERSECURITY &nbsp; / &nbsp; SECURITY TOOLING</sub>
 
 ### LinkSentry
 
-A phishing detection and URL inspection tool that examines suspicious links, domain information, redirects, and potential impersonation indicators.
+**Phishing Detection & URL Analysis**
 
-`Next.js` `FastAPI` `Python` `Docker`
+A defensive security tool that helps users inspect suspicious URLs and understand potential threats before visiting unfamiliar websites.
 
-<br>
+- URL structure and suspicious pattern analysis
+- Domain registration and network information
+- Redirect inspection
+- Brand impersonation indicators
+- Risk classification and analysis reports
 
-<sub>● &nbsp; IN DEVELOPMENT</sub>
+`Next.js` `Python` `FastAPI` `Docker` `Playwright`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<sub>In development</sub>
 
-<sub>05 &nbsp; / &nbsp; PRODUCTIVITY</sub>
+---
 
-### Zyncly
+<sub>PRODUCTIVITY &nbsp; / &nbsp; WEB APPLICATION</sub>
 
-A scheduling platform that simplifies availability sharing and appointment coordination, reducing the back-and-forth involved in finding a meeting time.
+### [Zyncly ↗](https://zyncly.vercel.app/)
 
-`Web Development` `Product Design`
+**Scheduling & Appointment Platform**
 
-<br>
+A scheduling application that helps people share their availability and coordinate appointments with less back-and-forth.
 
-**[Visit project ↗](https://zyncly.vercel.app/)**
+`Web Development` `Scheduling` `Product Design`
 
-</td>
-<td width="50%" valign="top">
+[Visit project ↗](https://zyncly.vercel.app/)
 
-<sub>06 &nbsp; / &nbsp; CREATIVE DEVELOPMENT</sub>
+---
 
-### Paul DR — Portfolio
+<sub>CREATIVE DEVELOPMENT &nbsp; / &nbsp; PERSONAL BRANDING</sub>
 
-My personal digital space, inspired by Japanese ink painting, natural landscapes, delicate motion, and interactive visual storytelling.
+### [Paul DR ↗](https://pauldr-portfolio.vercel.app/)
 
-`Next.js` `React` `Motion Design`
+**Interactive Developer Portfolio**
 
-<br>
+A personal portfolio exploring visual storytelling through ink-wash landscapes, interactive elements, parallax movement, and carefully timed animations.
 
-**[Explore portfolio ↗](https://pauldr-portfolio.vercel.app/)**
+`Next.js` `React` `Tailwind CSS` `Motion Design`
 
-</td>
-</tr>
-</table>
+[Explore portfolio ↗](https://pauldr-portfolio.vercel.app/)
 
-<br>
-
-## 04 &nbsp; / &nbsp; What I Use
+## Technology Stack
 
 <div align="center">
 
-<br>
+<h4>Programming Languages</h4>
 
-<sub>LANGUAGES</sub>
+<img src="https://skillicons.dev/icons?i=ts,js,python,java,cpp,cs,go,php&theme=dark&perline=8" alt="Programming Languages">
 
-<br>
-<br>
+<h4>Frontend & Mobile</h4>
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,java,cpp,cs,go,php&theme=dark&perline=8" alt="Programming languages">
+<img src="https://skillicons.dev/icons?i=nextjs,react,angular,flutter,tailwind,html,css&theme=dark&perline=7" alt="Frontend and Mobile">
 
-<br>
-<br>
-<br>
+<h4>Backend & Frameworks</h4>
 
-<sub>FRONTEND & MOBILE</sub>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,laravel&theme=dark&perline=6" alt="Backend and Frameworks">
 
-<br>
-<br>
+<h4>Databases & Infrastructure</h4>
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,angular,flutter,tailwind,html,css,sass&theme=dark&perline=8" alt="Frontend and mobile development">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,prisma,mongodb,firebase,docker&theme=dark&perline=7" alt="Databases and Infrastructure">
 
-<br>
-<br>
-<br>
+<h4>Artificial Intelligence & Data Science</h4>
 
-<sub>BACKEND & FRAMEWORKS</sub>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv&theme=dark&perline=5" alt="Artificial Intelligence and Data Science">
 
-<br>
-<br>
+<h4>Development & Design Tools</h4>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,laravel&theme=dark&perline=6" alt="Backend frameworks">
-
-<br>
-<br>
-<br>
-
-<sub>DATABASES & STORAGE</sub>
-
-<br>
-<br>
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,prisma&theme=dark&perline=6" alt="Databases and storage">
-
-<br>
-<br>
-<br>
-
-<sub>ARTIFICIAL INTELLIGENCE & DATA</sub>
-
-<br>
-<br>
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv&theme=dark&perline=5" alt="Artificial intelligence and data science">
-
-<br>
-<br>
-<br>
-
-<sub>DEVELOPMENT & DESIGN TOOLS</sub>
-
-<br>
-<br>
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,figma,vscode,postman,linux&theme=dark&perline=8" alt="Development and design tools">
-
-<br>
-<br>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,figma,vscode,postman,linux&theme=dark&perline=7" alt="Development and Design Tools">
 
 </div>
 
+<br>
+
 <details>
-<summary><strong>Additional technologies & skills</strong></summary>
+<summary><strong>View additional technologies and skills</strong></summary>
 
 <br>
 
-| Category | Technologies |
+| Area | Technologies & Skills |
 | :--- | :--- |
 | Languages | C, SQL, Bash, PowerShell |
 | Mobile | React Native, Expo |
-| UI Engineering | shadcn/ui, Responsive Design, Component Architecture |
-| Data Science | Pandas, NumPy, Matplotlib, Data Mining |
-| Backend | REST APIs, Authentication, Middleware |
-| Security | Input Validation, Rate Limiting, Access Control |
+| Interface Design | Figma, shadcn/ui, Responsive Design |
+| Data Analysis | Pandas, NumPy, Matplotlib |
+| Machine Learning | Classification, Regression, Data Mining |
+| API Development | REST APIs, Authentication, Middleware |
+| Application Security | Input Validation, Rate Limiting, Access Control |
 | Infrastructure | Docker Compose, Hostinger, Vercel |
-| Development | Git, GitHub, API Testing, Debugging |
+| Development | Git, GitHub, Debugging, API Testing |
 
 </details>
 
-<br>
+## Current Focus
 
-## 05 &nbsp; / &nbsp; Currently Exploring
+| Area | Focus |
+| :--- | :--- |
+| **Software Engineering** | Maintainable architecture and reusable components |
+| **Mobile Development** | Offline synchronization and native experiences |
+| **Application Security** | Secure authentication and defensive tooling |
+| **AI & Data** | Practical machine learning and automation |
+| **Creative Development** | Interactive interfaces and motion design |
 
-- Building offline-capable mobile applications for schools.
-- Improving application security and backend reliability.
-- Designing interactive websites with natural, expressive motion.
-- Applying machine learning to practical software problems.
-- Developing maintainable architecture for growing applications.
-
-<br>
-
-## 06 &nbsp; / &nbsp; GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
-<br>
-
-<img width="55%" src="https://github-stats-extended.vercel.app/api?username=delosreyesjohnpaul&show_icons=true&hide_border=true&bg_color=0D1117&title_color=91C9F7&text_color=C9D1D9&icon_color=91C9F7&border_radius=12&hide_title=false" alt="GitHub Statistics">
-
-<img width="40%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=delosreyesjohnpaul&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=91C9F7&text_color=C9D1D9&border_radius=12" alt="Most Used Languages">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=delosreyesjohnpaul&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area_color=1F6FEB&area=true&hide_border=true&hide_title=true&radius=10" alt="GitHub Contribution Activity">
 
 <br>
-<br>
 
-<sub>Language statistics reflect public repositories and may exclude private client work.</sub>
+<img width="55%" src="https://github-stats-extended.vercel.app/api?username=delosreyesjohnpaul&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&border_radius=10&rank_icon=github" alt="GitHub Statistics">
+<img width="40%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=delosreyesjohnpaul&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="Most Used Languages">
 
-<br>
-<br>
+<p>
+<sub>Statistics reflect public GitHub activity. Private client projects may not be represented.</sub>
+</p>
 
 </div>
+
+## Education & Experience
+
+**Freelance Full-Stack Developer**  
+A4Travels
+
+Web applications, internal business systems, database development, payment integrations, and mobile development.
+
+**Java Backend Developer Intern**  
+Accenture Philippines
+
+Enterprise application development, Java backend fundamentals, and exposure to frontend technologies.
+
+**Bachelor of Science in Computer Science**  
+Isabela State University — Cauayan Campus  
+Specialization in Data Mining
 
 ---
 
 <div align="center">
 
-<br>
+<h2>Let's work together.</h2>
 
-<sub>七転び八起き</sub>
+<p>
+Have a project in mind, an opportunity to discuss,<br>
+or an interesting engineering problem to solve?
+</p>
 
-<h3>Fall seven times, stand up eight.</h3>
+<a href="mailto:delosreyesjohnpaul30@gmail.com"><img src="https://img.shields.io/badge/CONTACT_ME-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me"></a>
+<a href="https://pauldr-portfolio.vercel.app/"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-21262D?style=for-the-badge&logo=vercel&logoColor=white" alt="View Portfolio"></a>
 
-<em>Always learning. Always building.</em>
+<p>
+<sub>
+<a href="https://www.linkedin.com/in/delos-reyes-john-paul-26b028260/">LinkedIn</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/delosreyesjohnpaul">GitHub</a>
+&nbsp; · &nbsp;
+<a href="mailto:delosreyesjohnpaul30@gmail.com">Email</a>
+</sub>
+</p>
 
-<br>
-<br>
-
-### Let's work together.
-
-I'm open to software development opportunities, freelance projects, and meaningful collaborations.
-
-<br>
-
-<a href="mailto:delosreyesjohnpaul30@gmail.com"><img src="https://img.shields.io/badge/GET_IN_TOUCH-91C9F7?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Get in touch"></a>
-
-<br>
-<br>
-
-[Portfolio](https://pauldr-portfolio.vercel.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/delos-reyes-john-paul-26b028260/) &nbsp; · &nbsp; [GitHub](https://github.com/delosreyesjohnpaul)
-
-<br>
-
-<sub>© 2026 John Paul Delos Reyes &nbsp; · &nbsp; Haku</sub>
-
-<br>
-<br>
-
-🦋
+<sub>© 2026 John Paul Delos Reyes</sub>
 
 </div>
